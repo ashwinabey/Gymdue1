@@ -1,0 +1,20 @@
+:root{--ink:#15181d;--mute:#626b77;--line:#e3e6ea;--bg:#f6f7f8;--card:#fff;--go:#0f6b46;--bad:#b42318;--warn:#8a5300}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:26px;margin:0}h2{font-size:17px;margin:24px 0 8px}
+p{margin:4px 0}.mute{color:var(--mute);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.tiles .card{margin:0}.tiles b{display:block;font-size:22px}
+.tag{font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;background:#e4f3ec;color:var(--go)}
+.tag.Expired{background:#fdeceb;color:var(--bad)}.tag.Due{background:#fdf1dc;color:var(--warn)}
+a{color:var(--go)}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:8px;padding:10px 14px;background:var(--go);color:#fff;text-decoration:none;cursor:pointer;display:inline-block}
+button.plain,.btn.plain{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button.danger{background:transparent;color:var(--bad);border:1px solid var(--line)}
+label{display:block;font-size:14px;color:var(--mute);margin-top:10px}
+input{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;margin-top:3px}
+summary{cursor:pointer;font-weight:600}
+.error{color:var(--bad)}
